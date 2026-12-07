@@ -1,6 +1,6 @@
 # Attack and detect
 
-[Overview](../README.md) | Previous: [Traffic mirroring](3-traffic-mirroring.md) | Next: [Everyday use](5-everyday-use.md)
+[Overview](../README.md) | Previous: [Windows logs](4-windows-logs.md) | Next: [Everyday use](6-everyday-use.md)
 
 **What:** act as the attacker, then as the defender.
 **Why:** this proves the whole chain works, and shows what an attack looks like from the other side.
@@ -65,4 +65,5 @@ For each alert, ask: who sent it, to whom, when, and what else happened around t
 ## Ideas for later
 
 - Compare a quiet, slow scan with this loud one.
-- Add log agents to the Windows servers, to see what happens **inside** them. At present only network traffic is watched.
+- Search the [Windows logs](4-windows-logs.md) for the same scan, to see what the servers recorded **inside**.
+- Add Sysmon for more detail about programs and connections.

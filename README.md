@@ -15,7 +15,7 @@ A practice network where one machine **attacks**, several machines are **attacke
 | pfSense | Firewall and router between all networks | all |
 | GOAD, five Windows servers | The targets: a deliberately vulnerable Active Directory | Victims, `192.168.10.0/24` |
 | Kali Linux | The attacker | Attack, `192.168.20.0/24` |
-| Security Onion | The watcher | Monitoring, `192.168.30.0/24` |
+| Security Onion | The watcher: sees copies of the traffic and receives logs from the Windows servers | Monitoring, `192.168.30.0/24` |
 | `mgmt-win` | Windows machine for opening the pfSense and Security Onion web pages | Management, `192.168.1.0/24` |
 | `goad-prov` | Container that built GOAD | Management |
 
@@ -30,8 +30,9 @@ A practice network where one machine **attacks**, several machines are **attacke
 | 5 | [Kali](docs/1-kali.md) | The attacker |
 | 6 | [Security Onion](docs/2-security-onion.md) | The watcher |
 | 7 | [Traffic mirroring](docs/3-traffic-mirroring.md) | Letting the watcher see the traffic |
-| 8 | [Attack and detect](docs/4-attack-and-detect.md) | Proof that it works |
-| | [Everyday use](docs/5-everyday-use.md) | Start, stop, reset, back up |
+| 8 | [Windows logs](docs/4-windows-logs.md) | Logs from inside the Windows servers |
+| 9 | [Attack and detect](docs/5-attack-and-detect.md) | Proof that it works |
+| | [Everyday use](docs/6-everyday-use.md) | Start, stop, reset, back up |
 
 ## Hardware used
 

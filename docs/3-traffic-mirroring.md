@@ -1,6 +1,6 @@
 # Traffic mirroring
 
-[Overview](../README.md) | Previous: [Security Onion](2-security-onion.md) | Next: [Attack and detect](4-attack-and-detect.md)
+[Overview](../README.md) | Previous: [Security Onion](2-security-onion.md) | Next: [Windows logs](4-windows-logs.md)
 
 **What:** Proxmox copies the traffic of Kali and the GOAD servers to Security Onion's sniffing card.
 **Why:** a bridge delivers traffic only to the machine it is meant for. Without a copy, Security Onion sees none of the attacks.

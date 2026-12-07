@@ -1,6 +1,6 @@
 # Everyday use
 
-[Overview](../README.md) | Previous: [Attack and detect](4-attack-and-detect.md)
+[Overview](../README.md) | Previous: [Attack and detect](5-attack-and-detect.md)
 
 All commands on this page run in the **Proxmox shell**. pfSense starts with the server and stays on.
 
@@ -33,7 +33,7 @@ for id in 107 109 108 106 110 111 112 102; do qm shutdown $id --timeout 600; don
 
 | VM | Snapshot |
 |----|----------|
-| GOAD, `106` to `110` | `clean-install` |
+| GOAD, `106` to `110` | `clean-install` (before the agents), `agent-installed` (with the agents) |
 | Kali, `111` | `clean-install` |
 | Security Onion, `112` | `after-setup`, `working-detection` |
 | pfSense, `200` | `working-rules` |
